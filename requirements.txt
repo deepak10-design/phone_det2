@@ -1,0 +1,16 @@
+ultralytics
+torch
+torchvision
+torchaudio
+opencv-python
+opencv-contrib-python
+mediapipe
+numpy
+Pillow
+matplotlib
+pandas
+scipy
+PyYAML
+requests
+protobuf
+tqdm
